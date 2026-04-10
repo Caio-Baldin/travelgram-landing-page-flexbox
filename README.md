@@ -10,6 +10,7 @@ Interface de uma landing page que simula o perfil de um usuário em uma platafor
 
 Este projeto foi desenvolvido com o objetivo de praticar a construção de layouts modernos utilizando **HTML e CSS**.
 A proposta foi reproduzir uma interface limpa e agradável, destacando informações do perfil e uma galeria de imagens.
+A interface foi implementada com base em um layout proposto pela Rocketseat.
 
 ---
 
